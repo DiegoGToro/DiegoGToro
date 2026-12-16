@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/diegogtoro">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:dandygarcia.dgt@gmail.com">
+  <a href="mailto:diandygarcia.dagt@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=DiegoGToro&label=Visitas&color=70a5fd&style=for-the-badge" alt="Visitas al perfil" />
