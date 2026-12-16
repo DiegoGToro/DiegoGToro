@@ -68,7 +68,7 @@ Me enfoco en construir soluciones prácticas, eficientes y seguras — aprovecha
     <td width="50%" valign="top">
       <h3>🐧 Linux, Redes & Infraestructura</h3>
       <p>
-        Administración diaria en <strong>Fedora Linux</strong>, contenedores con <strong>Docker</strong>, automatización con <strong>Ansible</strong>, diseño de topologías de red (Packet Tracer) y experiencia con entornos empresariales (IBM i / AS400).
+        Administración diaria en <strong>Fedora Linux</strong>, contenedores con <strong>Docker</strong>, automatización con <strong>Ansible</strong>, diseño de topologías empresariales en <strong>Cisco Packet Tracer</strong> (VLANs, OSPF/EIGRP, ACLs, NAT/PAT) y entornos IBM i / AS400.
       </p>
     </td>
     <td width="50%" valign="top">
@@ -134,14 +134,21 @@ Me enfoco en construir soluciones prácticas, eficientes y seguras — aprovecha
       <p><code>Python</code> <code>Gemini API</code> <code>Ollama</code> <code>AI Agents</code></p>
     </td>
     <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/DiegoGToro/cisco-networking-labs">Cisco Networking Labs</a></h3>
+      <p>
+        Laboratorios de redes empresariales en <strong>Cisco Packet Tracer</strong>: VLANs, 802.1Q, Trunking, VLSM, enrutamiento estático/RIPv2/OSPF/EIGRP, servicios DHCP/DNS/HTTP/SMTP, ACLs y NAT/PAT.
+      </p>
+      <p><code>Cisco Packet Tracer</code> <code>VLANs</code> <code>OSPF/EIGRP</code> <code>ACLs &amp; NAT</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/DiegoGToro/DockerLabs-Writeups">DockerLabs Writeups</a></h3>
       <p>
         Documentación técnica y paso a paso de máquinas resueltas en <strong>DockerLabs</strong>: enumeración, explotación ética, escalada de privilegios y metodología de pentesting.
       </p>
       <p><code>Pentesting</code> <code>Linux</code> <code>Docker</code> <code>Writeups</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>⚙️ <a href="https://github.com/DiegoGToro/NestJS-teslo-shop">NestJS Teslo Shop API</a></h3>
       <p>
@@ -149,6 +156,8 @@ Me enfoco en construir soluciones prácticas, eficientes y seguras — aprovecha
       </p>
       <p><code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Clean Architecture</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/DiegoGToro/Sistema-Ventas-SpringBoot">Sistema de Ventas — Spring Boot</a></h3>
       <p>
@@ -156,21 +165,12 @@ Me enfoco en construir soluciones prácticas, eficientes y seguras — aprovecha
       </p>
       <p><code>Java</code> <code>Spring Boot</code> <code>REST API</code> <code>SQL</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📈 HypeBotix — Grid Trading Bot</h3>
       <p>
         Bot de <em>grid trading</em> algorítmico en Python orientado a la ejecución automatizada de estrategias y gestión de órdenes sobre Hyperliquid.
       </p>
       <p><code>Python</code> <code>Automation</code> <code>Hyperliquid</code> <code>Trading</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📁 <a href="https://github.com/DiegoGToro/Manejo_Archivos_Planos">Manejo de Archivos Planos</a></h3>
-      <p>
-        Implementación práctica de estructuras de persistencia en archivos planos: acceso aleatorio, secuencial y serialización de objetos en Java.
-      </p>
-      <p><code>Java</code> <code>File I/O</code> <code>Serialization</code></p>
     </td>
   </tr>
 </table>
